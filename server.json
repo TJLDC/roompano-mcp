@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.TJLDC/roompano-mcp",
+  "title": "Roompano Listing Photo Planner",
+  "description": "Plan listing photos, virtual staging and room-by-room 360° views in English or French.",
+  "websiteUrl": "https://roompano.com/en",
+  "repository": {
+    "url": "https://github.com/TJLDC/roompano-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/TJLDC/roompano-mcp/releases/download/v1.0.0/roompano-mcp.mcpb",
+      "fileSha256": "68dea3c9f47c05a8acadba2e6d051f665f97e5a0a69f1d7e42d60b457affa6b9",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "manifest_version": "0.3",
+  "name": "roompano-mcp",
+  "display_name": "Roompano Listing Photo Planner",
+  "version": "1.0.0",
+  "description": "Plan property listing photos, virtual staging and room-by-room 360° views.",
+  "author": { "name": "Roompano", "url": "https://roompano.com/en" },
+  "homepage": "https://roompano.com/en",
+  "repository": { "type": "git", "url": "https://github.com/TJLDC/roompano-mcp" },
+  "license": "MIT-0",
+  "server": {
+    "type": "node",
+    "entry_point": "server.js",
+    "mcp_config": { "command": "node", "args": ["${__dirname}/server.js"] }
+  },
+  "tools": [
+    { "name": "list_listing_workflows", "description": "List Roompano workflows and photo limits." },
+    { "name": "plan_listing_photo", "description": "Plan a shot and open the matching workspace." }
+  ],
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": { "node": ">=20.0.0" }
+  }
+}
